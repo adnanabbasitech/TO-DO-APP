@@ -1,0 +1,168 @@
+ /* BACKGROUND */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* CENTER */
+.container {
+  margin-top: 15%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15%;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 360px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* TITLE */
+.title {
+  margin-bottom: 15px;
+  font-size: 25px;
+  font-weight: bold;
+  text-transform: uppercase;
+  word-spacing: 15px;
+  letter-spacing: 1px;
+}
+
+/* TASK INPUT */
+.input {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* REMINDER ROW */
+.reminder-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+/* REMINDER INPUT SMALL */
+.reminder-input {
+  flex: 1;
+  padding: 8px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* ADD BUTTON */
+.add-btn {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #11c511;
+  color: white;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* DELETE */
+.delete-btn {
+  padding: 6px 8px;
+  border: none;
+  border-radius: 5px;
+  background: red;
+  color: white;
+  cursor: pointer;
+}
+
+/* FILTER */
+.filter-container {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.filter-btn {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #333;
+}
+
+/* LIST */
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* REMINDER TEXT */
+.rem-time {
+  font-size: 12px;
+  color: blue;
+}
+.time-wrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom:3px;
+}
+
+.reminder-input {
+  width: 95%;
+  padding: 8px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: transparent;
+  position: relative;
+  z-index: 2;
+}
+
+/* fake placeholder inside input */
+.time-placeholder {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 10px;
+  color: #999;
+  pointer-events: none;
+  z-index: 1;
+  right: 0;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  .card {
+    width: 95%;
+  }
+
+  .reminder-row {
+    flex-direction: row;
+  }
+
+  .add-btn {
+    font-size: 12px;
+  }
+}
